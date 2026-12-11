@@ -3,5 +3,20 @@
   <channel>
     <title>Écluse</title>
     <language>fr</language>
+    <item>
+      <title>Écluse 0.9</title>
+      <pubDate>Fri, 11 Dec 2026 17:26:36 +0000</pubDate>
+      <sparkle:version>0.9</sparkle:version>
+      <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Mises à jour automatiques : Écluse cherche une nouvelle version une fois par jour et la propose dans une fenêtre, avec ses nouveautés ; un clic sur « Installer » suffit. Jamais de relance pendant une copie ou un backup. Réglages › Général : « Mises à jour automatiques » et « Rechercher ».</li>
+<li>Abonnement, pour la future version publique (coupé dans cette version) : 14 jours d&#x27;essai, jours restants dans l&#x27;infobulle du picto Réglages, section Abonnement tout en bas des Réglages, et pause forcée à la fin de l&#x27;essai. Paiement par Polar (bac à sable pour l&#x27;instant) : « S&#x27;abonner » ouvre la page de paiement, la clé reçue s&#x27;active dans Réglages › Abonnement (2 Mac au plus), puis se vérifie seule chaque jour.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.9/Ecluse-0.9.zip" type="application/octet-stream" sparkle:edSignature="cEjzXr3iu45icLJvdcZVS6yC0+54PN3OX673e2aN0dSdrSDdJbABBOEiXoq0O/v47yVq/ytUa4hNaWmt2Ah8DQ==" length="5160635" />
+    </item>
   </channel>
 </rss>
