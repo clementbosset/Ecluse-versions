@@ -4,6 +4,20 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.12.2</title>
+      <pubDate>Sat, 12 Dec 2026 19:06:07 +0000</pubDate>
+      <sparkle:version>0.12.2</sparkle:version>
+      <sparkle:shortVersionString>0.12.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>« Choisir » ouvre directement la page de paiement Polar de la formule (mensuel ou annuel).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.12.2/Ecluse-0.12.2.zip" type="application/octet-stream" sparkle:edSignature="Q/MTlEpsg9e/eEUUf3XydPZfqfABV1COOxC5VZ7XxLMpUUm/i9TT2XQDqsbmayI4B6j1luPwIYRJe7G9pIxEAw==" length="5452989" />
+    </item>
+    <item>
       <title>Écluse 0.12.1</title>
       <pubDate>Sat, 12 Dec 2026 18:48:26 +0000</pubDate>
       <sparkle:version>0.12.1</sparkle:version>
