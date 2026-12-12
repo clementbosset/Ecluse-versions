@@ -4,6 +4,23 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.12.1</title>
+      <pubDate>Sat, 12 Dec 2026 18:48:26 +0000</pubDate>
+      <sparkle:version>0.12.1</sparkle:version>
+      <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Abonnement actif : 14 jours d&#x27;essai, puis une clé d&#x27;activation (achat sur le site, clé reçue par e-mail). Clés bêta et à vie gratuites, données par Clément.</li>
+<li>Page Abonnement, dans le style de l&#x27;accueil : les deux formules (prix lus sur le site, 5,99 €/mois ou 59,99 €/an en attendant), l&#x27;essai restant, « J&#x27;ai une clé d&#x27;activation » (clé validée d&#x27;elle-même, motif en rouge si refusée). Avec une clé : la formule, la clé, « Délier ce Mac », « Gérer sur Polar ».</li>
+<li>Elle est la 3ᵉ page de l&#x27;accueil, et s&#x27;ouvre depuis Réglages › Général › Abonnement › Gérer (ligne avec l&#x27;état : jours d&#x27;essai, Mensuel, Annuel, Licence bêta…) ou depuis la pause forcée.</li>
+<li>Écluse Link 0.1.5 vérifie la clé auprès du vrai compte Polar.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.12.1/Ecluse-0.12.1.zip" type="application/octet-stream" sparkle:edSignature="9Fhy8MGR/pPUDanfRSyUNAP21c8x+GkCp3t2ply1C8SbyjuVshuFw1qPOEBDrjfgFXrcEqqCmWNRjWBKgEWWDA==" length="5452939" />
+    </item>
+    <item>
       <title>Écluse 0.12</title>
       <pubDate>Sat, 12 Dec 2026 17:04:51 +0000</pubDate>
       <sparkle:version>0.12</sparkle:version>
