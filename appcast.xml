@@ -4,6 +4,21 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.12</title>
+      <pubDate>Sat, 12 Dec 2026 17:04:51 +0000</pubDate>
+      <sparkle:version>0.12</sparkle:version>
+      <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Écluse en anglais : toute l&#x27;interface, les notifications, le rapport de déchargement et Écluse Link (0.1.4). Réglage « Langue » dans Général : Système (par défaut : français si le Mac est en français, anglais sinon), Français ou English ; un bouton « Relancer » applique le changement.</li>
+<li>Dossiers des nouveaux projets en anglais, quelle que soit la langue : FOOTAGE (au lieu de RUSHS), FOOTAGE/…/AUDIO (au lieu de SON), ASSETS/MUSIC, VIDEOS, FONTS, TEMPLATES. Les projets existants gardent leurs dossiers et Écluse continue d&#x27;y ranger.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.12/Ecluse-0.12.zip" type="application/octet-stream" sparkle:edSignature="1my8B0ut38pUcSJ6wkftsz265+cm+REBp1sdb5zGHuz8w+p53b0alW8jAEkDv0QXY7cSyaA3z2Nv/8x0Te+sCQ==" length="5421821" />
+    </item>
+    <item>
       <title>Écluse 0.11</title>
       <pubDate>Sat, 12 Dec 2026 16:36:39 +0000</pubDate>
       <sparkle:version>0.11</sparkle:version>
