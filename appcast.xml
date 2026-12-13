@@ -4,6 +4,29 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.13</title>
+      <pubDate>Sun, 13 Dec 2026 09:52:19 +0000</pubDate>
+      <sparkle:version>0.13</sparkle:version>
+      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Abonnement robuste : un serveur d&#x27;Écluse (Cloudflare) note le début de l&#x27;essai pour chaque Mac et vérifie la clé auprès de Polar ; ses réponses sont signées et contrôlées par Écluse. Réinstaller, effacer le trousseau, retoucher les préférences ou reculer l&#x27;horloge ne relancent plus l&#x27;essai et ne prolongent plus l&#x27;abonnement. Premier lancement sans réseau : 3 jours d&#x27;essai avant confirmation (« Connexion requise » ensuite).</li>
+<li>Écluse fonctionne à partir de macOS 14 Sonoma (au lieu de macOS 27). Avant macOS 14.4, la connexion Frame.io passe par l&#x27;ancienne fenêtre de connexion d&#x27;Apple.</li>
+</ul>
+<h3>Corrections de bugs</h3>
+<ul>
+<li>Abonnement : une erreur « introuvable » qui ne vient pas de Polar (adresse changée, réseau filtré) ne fait plus oublier la clé d&#x27;activation. Même correction dans Écluse Link 0.1.6, qui ne bloque plus l&#x27;abonnement pour la même raison.</li>
+<li>Abonnement bloqué après 30 jours sans réseau : Écluse retente la vérification à son lancement et à chaque ouverture du menu, sans attendre le lendemain.</li>
+<li>Essai fini ou abonnement arrêté : Écluse affiche « Aucun abonnement actif » dans les deux cas (une clé résiliée pouvait s&#x27;afficher « Essai terminé »).</li>
+<li>Accueil : sans carte ni disque branché, la recherche d&#x27;un volume ne continue plus après la fermeture de l&#x27;accueil.</li>
+<li>« Licence à vie » devient « Licence perpétuelle » (« Perpetual license »).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.13/Ecluse-0.13.zip" type="application/octet-stream" sparkle:edSignature="3n5Y8gQWO68FR0xTBZfSlEJvEjFg2Ijhb6tviyciBRIcGQhsIl95xR1SSegd+trcOmxacQ2D9E135AMLcGFxCQ==" length="5492569" />
+    </item>
+    <item>
       <title>Écluse 0.12.2</title>
       <pubDate>Sat, 12 Dec 2026 19:06:07 +0000</pubDate>
       <sparkle:version>0.12.2</sparkle:version>
