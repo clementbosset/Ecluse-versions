@@ -4,6 +4,31 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.13.1</title>
+      <pubDate>Sun, 13 Dec 2026 10:45:34 +0000</pubDate>
+      <sparkle:version>0.13.1</sparkle:version>
+      <sparkle:shortVersionString>0.13.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Clic droit sur une carte ignorée : « Éjecter » (en plus de « Ajouter au projet »).</li>
+<li>Écluse Link se met à jour tout seul : au lancement, si celui installé dans Premiere est plus ancien que celui d&#x27;Écluse, Écluse installe le nouveau (relancer Premiere pour le charger).</li>
+</ul>
+<h3>Corrections de bugs</h3>
+<ul>
+<li>Écluse Link 0.1.7 : une clé refusée est redemandée dès l&#x27;ouverture de Premiere, sans attendre une heure.</li>
+<li>Version d&#x27;Écluse Link affichée dans ses réglages (0.1.11) et dans Écluse (Réglages › Outils).</li>
+<li>Écluse Link 0.1.10 : bouton pause de la surveillance auto en haut, à gauche des réglages (gris = elle tourne, orange = en pause) ; picto réglages plus grand.</li>
+<li>Écluse Link 0.1.9 : les pictos (logo, réglages, dossiers) ne clignotent plus toutes les 5 s.</li>
+<li>Écluse Link 0.1.8 : un rush incomplet n&#x27;est plus importé (Premiere affichait « type de compression non pris en charge ») ; revenu réparé, il est importé.</li>
+<li>Carte éjectée avec plusieurs avertissements (rush incomplet, fichiers ignorés…) : « ⚠ 2 alertes » sur la tuile, le détail en l&#x27;étendant ; la tuile étendue n&#x27;est plus vide.</li>
+<li>Clic droit sur une tuile : le sous-menu « Alerte d&#x27;espace » ne se referme plus chaque seconde.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.13.1/Ecluse-0.13.1.zip" type="application/octet-stream" sparkle:edSignature="g8LiYRUwRqmzNS2fZ0aON2Ip62uB9fHbCTea/l6wqjPiCKiuQ5v7J5X0I9wlKGyU9Z+MM8Ej52hQxYXhxpYKBw==" length="5503395" />
+    </item>
+    <item>
       <title>Écluse 0.13</title>
       <pubDate>Sun, 13 Dec 2026 09:52:19 +0000</pubDate>
       <sparkle:version>0.13</sparkle:version>
