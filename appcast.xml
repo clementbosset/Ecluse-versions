@@ -4,6 +4,31 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.14.5</title>
+      <pubDate>Tue, 22 Dec 2026 21:41:59 +0000</pubDate>
+      <sparkle:version>0.14.5</sparkle:version>
+      <sparkle:shortVersionString>0.14.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Drone DJI branché en USB : le stockage interne et la carte SD sont un seul appareil. Un seul nom demandé, même si le stockage interne est vide.</li>
+<li>Écluse relancée alors qu&#x27;elle tourne (double-clic, Spotlight) : son menu s&#x27;ouvre, même quand macOS cache le picto derrière l&#x27;encoche.</li>
+<li>Réglages d&#x27;accessibilité de macOS respectés : « Réduire les animations » (plus de glissements, de respirations ni de flou) et « Augmenter le contraste » (contours et textes secondaires plus clairs). VoiceOver lit chaque tuile et ses boutons.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Cartes miroir (A7S III) : plus de doublons « _2 » quand la seconde carte date un rush d&#x27;une ou deux secondes plus tard ; seuls les rushs vraiment en plus sont copiés.</li>
+<li>Un seul projet par dossier du Principal : un ancien projet au même emplacement ne revient plus à côté du nouveau. Un doublon déjà présent est retiré de la liste, sans rien effacer.</li>
+<li>Écluse Link 0.2.1 : seuls les formats que Premiere sait lire sont proposés (.heic et .heif compris ; plus de .flac, de RAW photo ni de .insv).</li>
+<li>Trousseau du Mac : lu une fois toutes les 5 minutes au plus, au lieu de trois fois par seconde.</li>
+<li>Zones de clic du chevron et du bouton d&#x27;éjection un peu plus grandes, dessin inchangé.</li>
+<li>Nom du programme sans accent (Ecluse) ; l&#x27;app s&#x27;appelle toujours Écluse.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.14.5/Ecluse-0.14.5.zip" type="application/octet-stream" sparkle:edSignature="06eY7kXTi38ZBoZtk03O7iJ1WVlginhBGg+L2pIYCKV0KQFk6d4yrArV51biymYQHCU2td0dlafL8QwUeWEbBg==" length="5622459" />
+    </item>
+    <item>
       <title>Écluse 0.13.1</title>
       <pubDate>Sun, 13 Dec 2026 10:45:34 +0000</pubDate>
       <sparkle:version>0.13.1</sparkle:version>
