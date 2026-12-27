@@ -4,6 +4,27 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.14.7</title>
+      <pubDate>Sun, 27 Dec 2026 12:30:01 +0000</pubDate>
+      <sparkle:version>0.14.7</sparkle:version>
+      <sparkle:shortVersionString>0.14.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Deux formules : par mois, sans engagement, ou achat unique. La formule annuelle n&#x27;est plus proposée ; une clé annuelle marche toujours.</li>
+<li>« Licence » remplace « Abonnement » dans les réglages et les messages (« Aucune licence active · Choisir une formule »), sauf pour une clé mensuelle ou annuelle. Écluse Link 0.2.2 : « Licence Écluse requise ».</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Vidéos RAW Nikon (.NEV) et GoPro MAX (.360) copiées et vérifiées. Jusqu&#x27;ici, elles étaient oubliées sans message et la carte pouvait être annoncée « Formatable ».</li>
+<li>Format inconnu : un fichier de 5 Mo ou plus est copié et vérifié avec les vidéos, sans question. La carte n&#x27;est « Formatable » qu&#x27;avec lui.</li>
+<li>Photos RAW ajoutées : Nikon Coolpix, GoPro, OM System, Pentax, Samsung, Sigma, Leica, Phase One, Hasselblad.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.14.7/Ecluse-0.14.7.zip" type="application/octet-stream" sparkle:edSignature="WCeAmOS7gw8+50giEb4uSTXTp6BgoQH90U45bUWcdGkbLFYlFIO4sEzpfSW3dyePOE+qhCuNuI8rezsmS4mxAQ==" length="5626302" />
+    </item>
+    <item>
       <title>Écluse 0.14.5</title>
       <pubDate>Tue, 22 Dec 2026 21:41:59 +0000</pubDate>
       <sparkle:version>0.14.5</sparkle:version>
