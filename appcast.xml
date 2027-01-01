@@ -4,6 +4,29 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.15.1</title>
+      <pubDate>Fri, 01 Jan 2027 14:30:05 +0000</pubDate>
+      <sparkle:version>0.15.1</sparkle:version>
+      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections</h3>
+<ul>
+<li>Dossiers suivis (EXPORTS, ASSETS…) : une copie ne quitte le Backup que si le fichier a vraiment été supprimé du Principal. Un disque débranché pendant la lecture, un dossier illisible ou un nom dont seules les majuscules changent ne font plus rien effacer.</li>
+<li>Dossier suivi renommé (même EXPORTS, même si des fichiers ont changé entre-temps) : il reste suivi et ses copies suivent. Un fichier rangé ailleurs dans le projet garde sa copie.</li>
+<li>EXPORTS ou ASSETS coupé dans les Réglages : ses copies ne bougent vraiment plus, même après un redémarrage.</li>
+<li>Fichier supprimé pendant sa copie vers le Backup : il n&#x27;y laisse plus de copie oubliée, qui bloquait un nouveau fichier du même nom.</li>
+<li>« Supprimer » un rush introuvable : il ne revient plus à la réouverture du projet.</li>
+<li>Projet reçu sur un disque : Écluse n&#x27;écrit et n&#x27;efface jamais hors du dossier du projet, même si son fichier caché a été modifié.</li>
+<li>Carte branchée ou relancée pendant la pause automatique : sa tuile le dit et propose « Reprendre ».</li>
+<li>Petit écran : le menu défile sous la barre du haut au lieu de sortir de l&#x27;écran.</li>
+<li>Accueil : la dernière page dit par quoi commencer et où retrouver Écluse. Page Licence : la clé arrive par e-mail.</li>
+<li>Sécurité : un autre programme ne peut plus s&#x27;attacher à Écluse pendant qu&#x27;elle tourne.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.15.1/Ecluse-0.15.1.zip" type="application/octet-stream" sparkle:edSignature="2kKcASVMfrLlHAKwW43wjTqyNHqven94I9tRdrCodl8PeXoiY4/dlvqmzqR4EQVJdOJubMswJFQqcZDeodkZDQ==" length="5794370" />
+    </item>
+    <item>
       <title>Écluse 0.15</title>
       <pubDate>Thu, 31 Dec 2026 21:29:48 +0000</pubDate>
       <sparkle:version>0.15</sparkle:version>
