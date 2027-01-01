@@ -4,6 +4,20 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.15.2</title>
+      <pubDate>Fri, 01 Jan 2027 16:34:00 +0000</pubDate>
+      <sparkle:version>0.15.2</sparkle:version>
+      <sparkle:shortVersionString>0.15.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections</h3>
+<ul>
+<li>Tuiles des dossiers (ASSETS, EXPORTS…) : les derniers chiffres connus s&#x27;affichent dès l&#x27;ouverture du menu, puis s&#x27;actualisent si besoin.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.15.2/Ecluse-0.15.2.zip" type="application/octet-stream" sparkle:edSignature="emLJeT/Jykw76eggbiKjVMPu1ItQi0mktRD3FTGBR9PgG71vlTMezrQQOKCpkOC0CwfkOvG/BgJOJPRghuNcDg==" length="5803492" />
+    </item>
+    <item>
       <title>Écluse 0.15.1</title>
       <pubDate>Fri, 01 Jan 2027 14:30:05 +0000</pubDate>
       <sparkle:version>0.15.1</sparkle:version>
