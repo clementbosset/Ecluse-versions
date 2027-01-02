@@ -4,6 +4,22 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.15.3</title>
+      <pubDate>Sat, 02 Jan 2027 10:02:41 +0000</pubDate>
+      <sparkle:version>0.15.3</sparkle:version>
+      <sparkle:shortVersionString>0.15.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections</h3>
+<ul>
+<li>Rushs rangés à la main dans un dossier « BACKUP », « MISC », « GENERAL »… de la carte : ils sont maintenant copiés, et la carte n&#x27;est plus annoncée « Formatable » sans eux. Les vignettes et les fichiers de l&#x27;appareil restent laissés de côté.</li>
+<li>Téléchargements : un son reconnu à sa durée est proposé dans MUSIC, comme les autres (MUSIQUES dans un ancien projet qui a déjà ce dossier).</li>
+<li>Temps restant : « 4 min » et « 1 h 20 min », avec les espaces.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.15.3/Ecluse-0.15.3.zip" type="application/octet-stream" sparkle:edSignature="nnXwzeWcu6eU5wYKwReikqIDa6TF+tbbrRWorXM33E/4V40/SgTm2IJnf0eeozpYdajfs65arBzDwqNftIBMCA==" length="5808626" />
+    </item>
+    <item>
       <title>Écluse 0.15.2</title>
       <pubDate>Fri, 01 Jan 2027 16:34:00 +0000</pubDate>
       <sparkle:version>0.15.2</sparkle:version>
