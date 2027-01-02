@@ -4,6 +4,28 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.17.2</title>
+      <pubDate>Sat, 02 Jan 2027 14:49:15 +0000</pubDate>
+      <sparkle:version>0.17.2</sparkle:version>
+      <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Listes et clics droits au style d&#x27;Écluse partout (projets récents, listes des Réglages, clic droit sur une tuile), à la place de ceux de macOS. Flèches, Entrée et Échap y répondent. Les infobulles aussi.</li>
+<li>Raccourcis dans le menu : ⌘N nouveau projet, ⌘O ouvrir un projet, ⌘, Réglages.</li>
+<li>Navigation au clavier : si elle est allumée dans macOS, Tab circule entre les boutons du menu, Espace ou Entrée les active.</li>
+<li>VoiceOver : chaque bouton, interrupteur, liste et champ a un nom ; le picto de la barre des menus dit ce que fait Écluse ; une carte formatable, une question ou un problème sont annoncés.</li>
+<li>Écluse Link (Premiere 0.2.5, Resolve 0.1.2) : commandes nommées pour VoiceOver ; dans Resolve, Tab, Espace et Entrée fonctionnent.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Réglages : les pictos des notifications et des outils sont centrés entre eux.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.17.2/Ecluse-0.17.2.zip" type="application/octet-stream" sparkle:edSignature="Veu2pC4bMHEX71gYPy0VnimXt0rVgIiVr1iCRBMLZ6MdfGADed+klHDtv8F2cjxn1Ip+/qmhJcU2PfNrEWZOBw==" length="6006409" />
+    </item>
+    <item>
       <title>Écluse 0.17.1</title>
       <pubDate>Sat, 02 Jan 2027 12:20:00 +0000</pubDate>
       <sparkle:version>0.17.1</sparkle:version>
