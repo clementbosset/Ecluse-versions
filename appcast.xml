@@ -4,6 +4,43 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.17</title>
+      <pubDate>Sat, 02 Jan 2027 11:59:30 +0000</pubDate>
+      <sparkle:version>0.17</sparkle:version>
+      <sparkle:shortVersionString>0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Frame.io : un envoi peut être arrêté (carré Stop sur la tuile EXPORTS étendue, ou « Tout arrêter » au clic droit). Le fichier incomplet est retiré de Frame.io, l&#x27;export reste dans EXPORTS, et « Renvoyer » le relance. Un envoi en échec peut être abandonné avec la croix.</li>
+<li>Frame.io : le temps restant s&#x27;affiche pendant l&#x27;envoi.</li>
+<li>Glisser sur le picto une vidéo ou un dossier déjà dans EXPORTS l&#x27;envoie sur Frame.io : directement si « Envoyer sur Frame.io » est allumé pour le projet, sinon après confirmation.</li>
+</ul>
+<h2>0.16.1 — 02/01/2027</h2>
+<h3>Corrections</h3>
+<ul>
+<li>Page Éjecter : le bouton « Monter » d&#x27;un disque branché mais non monté le remonte à nouveau.</li>
+</ul>
+<h2>0.16 — 02/01/2027</h2>
+<h3>Nouveautés</h3>
+<ul>
+<li>Réglages › Appareils › « Vérification du Backup » : Complète, Moyenne (environ 10 % de chaque rush) ou Rapide (début, milieu et fin). La copie sur le Principal reste toujours vérifiée en entier.</li>
+<li>Réglages › Appareils › « Éjecter automatiquement » : Après le Backup, Après le Principal (le backup continue sans la carte, et Écluse vous prévient quand elle est formatable) ou Jamais.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Deux appareils identiques : une photo de même nom et de même taille, prise à une heure pile d&#x27;écart sur une autre carte, n&#x27;est plus prise pour une photo déjà copiée.</li>
+<li>Carte passée dans un autre lecteur après un changement d&#x27;heure : ses rushs déjà copiés sont reconnus à leur contenu, sans les relire en entier, et ne sont plus recopiés.</li>
+<li>Deux cartes copiées en même temps vers un disque exFAT : deux fichiers du même nom ne peuvent plus se remplacer.</li>
+<li>« Ouvrir dans Écluse » n&#x27;ouvre que les projets qu&#x27;Écluse connaît déjà, et l&#x27;achat ne mène qu&#x27;à la page de paiement de Polar.</li>
+<li>« Supprimer » un élément introuvable : rouge au survol, et l&#x27;infobulle dit que la copie du Backup va à la Corbeille.</li>
+<li>Question sur les dates pendant une copie : le bouton d&#x27;arrêt ne la touche plus, il revient une fois la réponse donnée.</li>
+<li>Licence : messages d&#x27;erreur plus clairs, qui restent affichés ; si l&#x27;essai n&#x27;a pas pu être confirmé, la page le dit et propose « Vérifier ».</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.17/Ecluse-0.17.zip" type="application/octet-stream" sparkle:edSignature="/wUyd0L2A0P611E7uHI1hVz65GpwOg0E7TNRsXs6/J1UYt2Ec0dnnXIrDfd8F+o7jb3vfH6Tkwrzx4+ZAUpdDQ==" length="5920845" />
+    </item>
+    <item>
       <title>Écluse 0.15.3</title>
       <pubDate>Sat, 02 Jan 2027 10:02:41 +0000</pubDate>
       <sparkle:version>0.15.3</sparkle:version>
