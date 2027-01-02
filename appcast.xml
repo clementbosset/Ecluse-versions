@@ -4,6 +4,28 @@
     <title>Écluse</title>
     <language>fr</language>
     <item>
+      <title>Écluse 0.17.1</title>
+      <pubDate>Sat, 02 Jan 2027 12:20:00 +0000</pubDate>
+      <sparkle:version>0.17.1</sparkle:version>
+      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Nouveau projet : le nom d&#x27;abord, avec un exemple grisé et un bouton « Suivant », puis « Un dossier par jour ? ». Si le nom est déjà pris, l&#x27;erreur reste affichée jusqu&#x27;à la frappe suivante.</li>
+<li>Écluse Link : une fois installé, l&#x27;accueil et les Réglages disent où ouvrir le panneau ; après un échec, ils disent pourquoi ou quoi faire.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Copie ratée : la tuile dit la cause (« Disque plein », « Écriture refusée », « Disque débranché », « Dossier introuvable »…) au lieu de « Problème » ou de « fichiers illisibles » quand c&#x27;est le disque, et non la carte. Les messages du système ne s&#x27;affichent plus en anglais.</li>
+<li>« Vous » partout dans les textes.</li>
+<li>Un disque manquant est « absent » partout ; plusieurs textes anglais repris.</li>
+<li>Écluse Link (Premiere 0.2.4, Resolve 0.1.1) : les erreurs s&#x27;affichent en rouge, les alertes en orange, et « à importer » en bleu.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/clementbosset/Ecluse-versions/releases/download/v0.17.1/Ecluse-0.17.1.zip" type="application/octet-stream" sparkle:edSignature="WKApWSkaFGH938gB47dNfpjDrfKESK9pu1535OWtan2nSnTnrMkFVDE9BUaXkKIPP9HThs8r1dDIrUdbPDCyCg==" length="5928583" />
+    </item>
+    <item>
       <title>Écluse 0.17</title>
       <pubDate>Sat, 02 Jan 2027 11:59:30 +0000</pubDate>
       <sparkle:version>0.17</sparkle:version>
